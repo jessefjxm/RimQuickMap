@@ -1,8 +1,8 @@
-# RimQuickMap
+# RimQuickMap - Deterministic Map Generation Tool
 
 > **Development tool.** RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
 
-RimWorld 1.7 mod for deterministic map selection.
+RimWorld 1.7 development tool for deterministic map generation.
 
 RimQuickMap generates a colony map from exact world conditions — biome, hilliness,
 coastline, ocean-neighbour count, map size and world seed — instead of rerolling
@@ -10,7 +10,7 @@ the planet until a suitable tile appears. The same world plus the same request
 always selects the same tile, and the report records everything needed to
 reproduce that map.
 
-**Steam Workshop:** [RimQuickMap - Deterministic Map Selection](https://steamcommunity.com/sharedfiles/filedetails/?id=3854909759)
+**Steam Workshop:** [RimQuickMap - Deterministic Map Generation Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=3854909759)
 
 ## What it does
 

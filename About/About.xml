@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>RimQuickMap</name>
+  <name>RimQuickMap - Deterministic Map Generation Tool</name>
   <author>jessefjxm</author>
   <packageId>jessefjxm.RimQuickMap</packageId>
   <modVersion>1.0.0</modVersion>
