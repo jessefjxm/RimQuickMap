@@ -8,6 +8,8 @@ the planet until a suitable tile appears. The same world plus the same request
 always selects the same tile, and the report records everything needed to
 reproduce that map.
 
+**Steam Workshop:** [RimQuickMap - Deterministic Map Selection](https://steamcommunity.com/sharedfiles/filedetails/?id=3854909759)
+
 ## What it does
 
 - Scans the generated world for a buildable tile and applies the requested filters.
