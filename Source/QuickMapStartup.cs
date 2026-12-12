@@ -71,6 +71,35 @@ namespace RimQuickMap
             return false;
         }
 
+        /// <summary>主菜单 UI 入口：直接使用给定请求，不经过门控文件。</summary>
+        public static bool StartFromUI(QuickMapRequest req)
+        {
+            if (req == null)
+            {
+                return false;
+            }
+
+            QuickMapContext.PendingStartup = req;
+            QuickMapContext.PendingSelection = null;
+            QuickMapContext.WorldSeedString = null;
+            QuickMapContext.ActiveRequest = req;
+
+            try
+            {
+                Run(req);
+                return true;
+            }
+            catch (Exception e)
+            {
+                Log.Error("[RimQuickMap] UI startup failed: " + e);
+                QuickMapReport.WriteFailure(req, e.GetType().Name + ": " + e.Message);
+                QuickMapContext.PendingStartup = null;
+                QuickMapContext.PendingSelection = null;
+                QuickMapContext.ActiveRequest = null;
+                return false;
+            }
+        }
+
         private static void Run(QuickMapRequest req)
         {
             Current.ProgramState = ProgramState.Entry;

@@ -14,8 +14,9 @@ untouched.
 | `Game.InitNewGame` (postfix) | Applies the focus/camera, clears fog when requested, schedules screenshots/saves, writes the dump and the final report after the new colony map exists. |
 | `Root_Play.Update` (postfix) | In-game mode. Polls `quickmap-next.txt` every 30 frames while playing, adds a settlement and generates the map synchronously on the main thread, then switches the current map. |
 | `GenStep_Scatterer.Generate` (prefix) | Optional `skip` support for deterministic map comparisons. |
+| `DebugWindowsOpener.DrawButtons` (postfix) | Appends the RimQuickMap icon to the top dev toolbar (main menu and in game). |
 
-Both modes share:
+The file modes and the UI share:
 
 - `QuickMapGate` — request lookup and parsing.
 - `QuickMapSelector` — candidate scan, filters and deterministic ordering.
@@ -23,9 +24,24 @@ Both modes share:
 - `QuickMapDump` — cell-by-cell map snapshots.
 - `QuickMapRuntime` — focus, camera, screenshots, save scheduling and the
   in-game map creation path.
+- `QuickMapUI` / `Dialog_QuickMap` — dev-toolbar icon and the condition form.
 
 The mod never touches terrain, rendering or existing maps. `regen` is the only
 path that replaces a map, and it is explicitly opt-in.
+
+### UI mode
+
+With dev mode on, `DebugWindowsOpener` draws an extra icon in the top toolbar.
+`Dialog_QuickMap` collects the conditions and builds the same `QuickMapRequest`:
+
+- main menu: `QuickMapStartup.StartFromUI(req)` runs the normal startup setup
+  inside a long event, then `PageUtility.InitGameStart()`; the `InitNewGame`
+  postfix writes the report and applies focus/screenshots as usual;
+- in game: the dialog writes `quickmap-next.txt` with `QuickMapGate.WriteRequest`
+  and the existing `Root_Play.Update` poller consumes it (confirmation first).
+
+UI assets live under `Common/Textures` and `Common/Languages`; `LoadFolders.xml`
+must list `Common` for them to load.
 
 ### Map generation threading
 
@@ -57,7 +73,8 @@ dotnet build Source/RimQuickMap.csproj -c Release `
 built `RimQuickMap.dll`, then verifies:
 
 - the target signatures (`Root_Play.SetupForQuickTestPlay`, `Game.InitNewGame`,
-  `Root_Play.Update`, `GenStep_Scatterer.Generate`, world/tile APIs);
+  `Root_Play.Update`, `GenStep_Scatterer.Generate`, `DebugWindowsOpener.DrawButtons`,
+  world/tile APIs);
 - real Harmony binding of every patch and its owner id;
 - request parsing for presets, overrides, warnings and clamping;
 - that the startup prefix returns `true` when no request file exists;
@@ -79,6 +96,10 @@ scenario):
 
 1. **Dormant**: no request file, normal launch. No `[RimQuickMap]` status line,
    no world/map generated, normal main menu.
+   **UI**: dev mode on, the pin icon appears in the top dev toolbar; open the
+   dialog, use Randomize all, and start a colony from the main menu. In game,
+   open the same dialog, confirm, and verify the new map; check the localized
+   labels and that the custom icon (not a vanilla fallback) is used.
 2. **Startup, plain**: `kind=plain` + `-quicktest`. Report `mode=startup
    status=OK`, `coastal=False`, `oceanNeighbors=0`.
 3. **Startup, coastal**: `kind=coastal` + `-quicktest`. Report `status=OK`,
@@ -112,6 +133,9 @@ Runtime files that belong in the Workshop upload:
 About/About.xml
 About/Preview.png
 About/PublishedFileId.txt   (only after the item exists; must match the item id)
+Common/Textures/UI/RimQuickMapButton.png
+Common/Languages/English/Keyed/RimQuickMap.xml
+Common/Languages/ChineseSimplified/Keyed/RimQuickMap.xml
 1.7/Assemblies/RimQuickMap.dll
 LoadFolders.xml
 ```

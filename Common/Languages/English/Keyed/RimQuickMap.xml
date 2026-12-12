@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimQuickMap.Tooltip>RimQuickMap: generate a map from conditions</RimQuickMap.Tooltip>
+  <RimQuickMap.Title>RimQuickMap - map generation</RimQuickMap.Title>
+  <RimQuickMap.Mode.Startup>Start a new colony (Crashlanded, Cassandra, Rough).</RimQuickMap.Mode.Startup>
+  <RimQuickMap.Mode.Ingame>Add a settlement and a map to the current save. Back up the save first.</RimQuickMap.Mode.Ingame>
+  <RimQuickMap.Preset>Preset</RimQuickMap.Preset>
+  <RimQuickMap.Preset.Plain>Plain</RimQuickMap.Preset.Plain>
+  <RimQuickMap.Preset.Coastal>Coastal</RimQuickMap.Preset.Coastal>
+  <RimQuickMap.Preset.Custom>Custom</RimQuickMap.Preset.Custom>
+  <RimQuickMap.Biome>Biome</RimQuickMap.Biome>
+  <RimQuickMap.Hilliness>Hilliness</RimQuickMap.Hilliness>
+  <RimQuickMap.Hilliness.Flat>Flat</RimQuickMap.Hilliness.Flat>
+  <RimQuickMap.Hilliness.SmallHills>Small hills</RimQuickMap.Hilliness.SmallHills>
+  <RimQuickMap.Hilliness.LargeHills>Large hills</RimQuickMap.Hilliness.LargeHills>
+  <RimQuickMap.Hilliness.Mountainous>Mountainous</RimQuickMap.Hilliness.Mountainous>
+  <RimQuickMap.Coast>Coast</RimQuickMap.Coast>
+  <RimQuickMap.Coast.Inland>Inland</RimQuickMap.Coast.Inland>
+  <RimQuickMap.Coast.Coastal>Coastal</RimQuickMap.Coast.Coastal>
+  <RimQuickMap.Coast.SingleSided>Single-sided coast</RimQuickMap.Coast.SingleSided>
+  <RimQuickMap.MapSize>Map size</RimQuickMap.MapSize>
+  <RimQuickMap.Seed>Seed (blank = random)</RimQuickMap.Seed>
+  <RimQuickMap.Randomize>Randomize all parameters</RimQuickMap.Randomize>
+  <RimQuickMap.RandomizeHint>Random values may not match a tile; the report will show FAILED if none match.</RimQuickMap.RandomizeHint>
+  <RimQuickMap.Advanced.Show>Show advanced</RimQuickMap.Advanced.Show>
+  <RimQuickMap.Advanced.Hide>Hide advanced</RimQuickMap.Advanced.Hide>
+  <RimQuickMap.MinOcean>Min ocean neighbours</RimQuickMap.MinOcean>
+  <RimQuickMap.MaxOcean>Max ocean neighbours</RimQuickMap.MaxOcean>
+  <RimQuickMap.Coverage>World coverage</RimQuickMap.Coverage>
+  <RimQuickMap.Mutators>Tile mutators (comma-separated)</RimQuickMap.Mutators>
+  <RimQuickMap.SaveName>Save name (optional)</RimQuickMap.SaveName>
+  <RimQuickMap.Focus>Camera focus</RimQuickMap.Focus>
+  <RimQuickMap.Focus.Auto>Auto</RimQuickMap.Focus.Auto>
+  <RimQuickMap.Focus.None>None</RimQuickMap.Focus.None>
+  <RimQuickMap.Focus.Center>Center</RimQuickMap.Focus.Center>
+  <RimQuickMap.Focus.Shore>Shore</RimQuickMap.Focus.Shore>
+  <RimQuickMap.Generate>Generate</RimQuickMap.Generate>
+  <RimQuickMap.Cancel>Cancel</RimQuickMap.Cancel>
+  <RimQuickMap.Any>Any</RimQuickMap.Any>
+  <RimQuickMap.ConfirmIngame>Add a new settlement and map to the current save? This changes the save. Continue?</RimQuickMap.ConfirmIngame>
+  <RimQuickMap.Queued>RimQuickMap: request queued; the map will generate shortly.</RimQuickMap.Queued>
+  <RimQuickMap.QueueFailed>RimQuickMap: could not write the request</RimQuickMap.QueueFailed>
+</LanguageData>

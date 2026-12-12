@@ -112,6 +112,21 @@ namespace RimQuickMapProbe
             CheckPatched(initNewGame, "InitNewGame", prefix: false, postfix: true);
             CheckPatched(rootUpdate, "Root_Play.Update", prefix: false, postfix: true);
 
+            var debugOpener = AccessTools.TypeByName("Verse.DebugWindowsOpener");
+            Check(debugOpener != null, "Verse.DebugWindowsOpener");
+            if (debugOpener != null)
+            {
+                var drawButtons = Method(debugOpener, "DrawButtons", Type.EmptyTypes,
+                    BindingFlags.Instance | BindingFlags.NonPublic);
+                Check(drawButtons != null && drawButtons.ReturnType == typeof(void),
+                    "DebugWindowsOpener.DrawButtons()");
+                if (drawButtons != null)
+                {
+                    CheckPatched(drawButtons, "DebugWindowsOpener.DrawButtons (dev toolbar)",
+                        prefix: false, postfix: true);
+                }
+            }
+
             Console.WriteLine();
             Console.WriteLine("=== 3. 门控解析 ===");
             var plain = QuickMapGate.Parse("probe", new[] { "kind=plain" }, false);

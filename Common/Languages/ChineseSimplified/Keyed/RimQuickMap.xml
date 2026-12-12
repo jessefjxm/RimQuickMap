@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimQuickMap.Tooltip>RimQuickMap：按条件生成地图</RimQuickMap.Tooltip>
+  <RimQuickMap.Title>RimQuickMap - 地图生成</RimQuickMap.Title>
+  <RimQuickMap.Mode.Startup>开始一局新殖民地（Crashlanded 剧本，Cassandra，Rough 难度）。</RimQuickMap.Mode.Startup>
+  <RimQuickMap.Mode.Ingame>给当前存档新增一个定居点和一张地图。请先备份存档。</RimQuickMap.Mode.Ingame>
+  <RimQuickMap.Preset>预设</RimQuickMap.Preset>
+  <RimQuickMap.Preset.Plain>平原</RimQuickMap.Preset.Plain>
+  <RimQuickMap.Preset.Coastal>海边</RimQuickMap.Preset.Coastal>
+  <RimQuickMap.Preset.Custom>自定义</RimQuickMap.Preset.Custom>
+  <RimQuickMap.Biome>生物群系</RimQuickMap.Biome>
+  <RimQuickMap.Hilliness>山地度</RimQuickMap.Hilliness>
+  <RimQuickMap.Hilliness.Flat>平坦</RimQuickMap.Hilliness.Flat>
+  <RimQuickMap.Hilliness.SmallHills>小丘陵</RimQuickMap.Hilliness.SmallHills>
+  <RimQuickMap.Hilliness.LargeHills>大丘陵</RimQuickMap.Hilliness.LargeHills>
+  <RimQuickMap.Hilliness.Mountainous>山地</RimQuickMap.Hilliness.Mountainous>
+  <RimQuickMap.Coast>海岸</RimQuickMap.Coast>
+  <RimQuickMap.Coast.Inland>内陆</RimQuickMap.Coast.Inland>
+  <RimQuickMap.Coast.Coastal>临海</RimQuickMap.Coast.Coastal>
+  <RimQuickMap.Coast.SingleSided>单侧临海</RimQuickMap.Coast.SingleSided>
+  <RimQuickMap.MapSize>地图尺寸</RimQuickMap.MapSize>
+  <RimQuickMap.Seed>种子（留空随机）</RimQuickMap.Seed>
+  <RimQuickMap.Randomize>随机生成所有参数</RimQuickMap.Randomize>
+  <RimQuickMap.RandomizeHint>随机参数可能匹配不到地块；匹配不到时报告会显示 FAILED。</RimQuickMap.RandomizeHint>
+  <RimQuickMap.Advanced.Show>展开高级</RimQuickMap.Advanced.Show>
+  <RimQuickMap.Advanced.Hide>收起高级</RimQuickMap.Advanced.Hide>
+  <RimQuickMap.MinOcean>最少海洋邻居</RimQuickMap.MinOcean>
+  <RimQuickMap.MaxOcean>最多海洋邻居</RimQuickMap.MaxOcean>
+  <RimQuickMap.Coverage>世界陆地覆盖率</RimQuickMap.Coverage>
+  <RimQuickMap.Mutators>地块 mutator（逗号分隔）</RimQuickMap.Mutators>
+  <RimQuickMap.SaveName>存档名（可选）</RimQuickMap.SaveName>
+  <RimQuickMap.Focus>镜头位置</RimQuickMap.Focus>
+  <RimQuickMap.Focus.Auto>自动</RimQuickMap.Focus.Auto>
+  <RimQuickMap.Focus.None>无</RimQuickMap.Focus.None>
+  <RimQuickMap.Focus.Center>中心</RimQuickMap.Focus.Center>
+  <RimQuickMap.Focus.Shore>海岸</RimQuickMap.Focus.Shore>
+  <RimQuickMap.Generate>生成</RimQuickMap.Generate>
+  <RimQuickMap.Cancel>取消</RimQuickMap.Cancel>
+  <RimQuickMap.Any>任意</RimQuickMap.Any>
+  <RimQuickMap.ConfirmIngame>将向当前存档新增定居点和地图，这会改变存档。继续？</RimQuickMap.ConfirmIngame>
+  <RimQuickMap.Queued>RimQuickMap：请求已排队，地图稍后生成。</RimQuickMap.Queued>
+  <RimQuickMap.QueueFailed>RimQuickMap：写入请求失败</RimQuickMap.QueueFailed>
+</LanguageData>

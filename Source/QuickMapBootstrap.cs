@@ -51,6 +51,12 @@ namespace RimQuickMap
                 () => AccessTools.Method(typeof(QuickMapSkip), "Prefix"),
                 null);
 
+            TryPatch(harmony, "DebugWindowsOpener.DrawButtons (dev toolbar)",
+                () => AccessTools.Method(typeof(DebugWindowsOpener), "DrawButtons"),
+                null,
+                () => AccessTools.Method(typeof(QuickMapToolbar), "Postfix"));
+
+
             Log.Message("[RimQuickMap] ready (" + source + "); gate dir=" + QuickMapGate.DataDir()
                         + "; startup gate=" + QuickMapGate.StartupFileName
                         + "; in-game gate=" + QuickMapGate.NextFileName);

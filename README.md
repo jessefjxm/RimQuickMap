@@ -2,7 +2,7 @@
 
 > **Development tool.** RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
 
-**This is not gameplay content.** RimQuickMap only provides a file-based interface. It adds no UI, buildings, items, research or gameplay; without a request file it does nothing. Installing it does not add playable content to the game.
+**This is not gameplay content.** RimQuickMap provides a small dev-toolbar dialog and a file-based interface. It adds no buildings, items, research or gameplay; without a request file or a dialog action it does nothing. Installing it does not add playable content to the game.
 
 RimWorld 1.7 development tool for deterministic map generation.
 
@@ -33,9 +33,10 @@ RimQuickMap reuses the vanilla `-quicktest` new-colony flow and only replaces th
   ocean-neighbour count (ascending), then tile id.
 - Records the world seed, tile id, map seed, world fingerprint and a hash of the
   active mod list.
-- Adds no content, no research, no buildings and no UI button. Without a request
-  file it is completely dormant: every patch passes through to vanilla, no world
-  or map is generated, and no save is written.
+- Adds no gameplay content, research or buildings. A dev-toolbar dialog and the
+  request files are the only inputs. Without either it is completely dormant:
+  every patch passes through to vanilla, no world or map is generated, and no
+  save is written.
 
 ## Requirements
 
@@ -95,7 +96,24 @@ game and switches to it. It changes the current save, so make a backup first.
    switches the camera to it, and moves the request file into
    `quickmap-consumed/`.
 
-Both modes share the same request format and the same selection code.
+All entry points use the same selection code and the same request fields.
+
+## UI mode
+
+With dev mode on, RimQuickMap adds a map-pin icon to the top dev toolbar — the
+same toolbar visible on the main menu and in game.
+
+- **Main menu:** choose conditions and press Generate. It starts a new
+  Crashlanded colony (Cassandra, Rough) on the selected map.
+- **In game:** choose conditions and press Generate. A confirmation appears,
+  then the map is added to the current save as a new settlement.
+- **Randomize all parameters** fills the form with random values.
+- **Advanced** exposes ocean-neighbour bounds, world coverage, tile mutators,
+  a save name and camera focus.
+
+The request-file interface remains available for automation. The dialog builds
+the same request and either starts the colony directly (main menu) or writes
+`quickmap-next.txt` (in game).
 
 ## Request format
 
@@ -196,7 +214,8 @@ See the reference for details.
   roughly 57,000 buildable tiles and the scan takes well under a second.
 - In-game mode adds a settlement and a map to the current save. It is not a map
   preview and not a map editor.
-- The mod has no in-game UI; all input is through the request files.
+- The dialog is only visible in dev mode because it lives in the dev toolbar.
+  The request files work without dev mode.
 
 ## Building from source
 
