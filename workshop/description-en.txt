@@ -1,8 +1,24 @@
 RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
 
+[b]This is not gameplay content.[/b] RimQuickMap only provides a file-based interface. It adds no UI, buildings, items, research or gameplay; without a request file it does nothing. Installing it does not add playable content to the game.
+
 [b]RimQuickMap[/b] generates a colony map from exact world conditions — biome, hilliness, coastline, ocean neighbours, map size and world seed — instead of rerolling the planet until the right tile appears.
 
 The same world and the same request always choose the same tile, and the report records the seed and tile id needed to reproduce the map.
+
+[h2]Why not the vanilla -quicktest?[/h2]
+
+RimWorld ships with -quicktest: it skips the main menu, generates a random world, and starts a Crashlanded colony on a random tile. That is enough to check that the game boots, but not enough for map development, comparison or verification:
+
+[list]
+[*]The starting tile is random: there is no way to request a biome, hilliness, coastline or ocean-neighbour count.
+[*]The world and tile cannot be pinned: every launch is a different map; vanilla has no supported seed+tile entry point and writes no reproducible seed/tile record.
+[*]There is no structured report: you have to dig through the log or the save.
+[*]It only starts a new colony through -quicktest: it cannot add a matching map to an existing save.
+[*]It cannot dump the whole map or capture fixed-camera screenshots at generation time, so cross-mod same-map A/B comparisons have no baseline.
+[/list]
+
+RimQuickMap reuses the vanilla -quicktest new-colony flow and only replaces the tile selection: it filters by conditions, always picks the same tile for the same world + request, and records worldSeed/tile/mapSeed/world fingerprint/mod hash in a report. It also adds in-game map creation, dumps and screenshot helpers.
 
 [h2]How to use[/h2]
 

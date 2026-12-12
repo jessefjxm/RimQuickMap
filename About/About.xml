@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>RimQuickMap - Deterministic Map Generation Tool</name>
+  <name>RimQuickMap - Deterministic Map Generation Dev/Test Tool</name>
   <author>jessefjxm</author>
   <packageId>jessefjxm.RimQuickMap</packageId>
   <modVersion>1.0.0</modVersion>
@@ -20,6 +20,10 @@
     <li>ludeon.rimworld</li>
   </loadAfter>
   <description>RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
+
+This is not gameplay content. RimQuickMap only provides a file-based interface: no UI, buildings, items, research or gameplay; without a request file it does nothing.
+
+Why not the vanilla -quicktest? RimWorld's -quicktest skips the menu and starts a Crashlanded colony on a random tile of a random world. That is enough to verify the game boots, but not to develop or compare maps: the tile is random, the world cannot be pinned (no supported seed+tile input), there is no structured report, it cannot add a map to an existing save, and it cannot dump the map or take fixed-camera screenshots. RimQuickMap reuses that new-colony flow and replaces only the tile selection, adding conditions, deterministic selection, reports, in-game map creation, dumps and screenshot helpers.
 
 RimQuickMap starts a new colony on a map that matches exact world conditions, instead of rerolling the planet until the right tile appears.
 

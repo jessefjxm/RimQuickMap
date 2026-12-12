@@ -1,6 +1,8 @@
-# RimQuickMap - Deterministic Map Generation Tool
+# RimQuickMap - Deterministic Map Generation Dev/Test Tool
 
 > **Development tool.** RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
+
+**This is not gameplay content.** RimQuickMap only provides a file-based interface. It adds no UI, buildings, items, research or gameplay; without a request file it does nothing. Installing it does not add playable content to the game.
 
 RimWorld 1.7 development tool for deterministic map generation.
 
@@ -10,7 +12,19 @@ the planet until a suitable tile appears. The same world plus the same request
 always selects the same tile, and the report records everything needed to
 reproduce that map.
 
-**Steam Workshop:** [RimQuickMap - Deterministic Map Generation Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=3854909759)
+**Steam Workshop:** [RimQuickMap - Deterministic Map Generation Dev/Test Tool](https://steamcommunity.com/sharedfiles/filedetails/?id=3854909759)
+
+## Why this mod exists
+
+RimWorld already has a `-quicktest` launch option: it skips the main menu, generates a random world, and starts a Crashlanded colony on a random tile. That is enough to check that the game boots, but not enough for map development, comparison or verification:
+
+- The starting tile is random: there is no way to request a biome, hilliness, coastline or ocean-neighbour count.
+- The world and tile cannot be pinned: every launch is a different map; vanilla has no supported seed+tile entry point and writes no reproducible seed/tile record.
+- There is no structured report: you have to dig through the log or the save.
+- It only starts a new colony through `-quicktest`: it cannot add a matching map to an existing save.
+- It cannot dump the whole map or capture fixed-camera screenshots at generation time, so cross-mod same-map A/B comparisons have no baseline.
+
+RimQuickMap reuses the vanilla `-quicktest` new-colony flow and only replaces the tile selection: it filters by conditions, always picks the same tile for the same world + request, and records `worldSeed`/`tile`/`mapSeed`/`worldFingerprint`/`modsHash` in a report. It also adds in-game map creation, dumps and screenshot helpers.
 
 ## What it does
 

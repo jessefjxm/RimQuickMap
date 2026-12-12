@@ -2,8 +2,8 @@
   {
     "folder": "RimQuickMap",
     "packageId": "jessefjxm.RimQuickMap",
-    "name_en": "RimQuickMap - Deterministic Map Generation Tool",
-    "name_zh": "RimQuickMap - 精准地图生成工具",
+    "name_en": "RimQuickMap - Deterministic Map Generation Dev/Test Tool",
+    "name_zh": "RimQuickMap - 精准地图生成开发测试工具",
     "preview": "D:\\工作综合区\\rimworld-mod-lab\\src\\RimQuickMap\\About\\Preview.png",
     "description_en": "D:\\工作综合区\\rimworld-mod-lab\\src\\RimQuickMap\\workshop\\description-en.txt",
     "description_zh": "D:\\工作综合区\\rimworld-mod-lab\\src\\RimQuickMap\\workshop\\description-zh.txt",
