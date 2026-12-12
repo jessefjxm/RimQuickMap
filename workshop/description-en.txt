@@ -1,3 +1,5 @@
+RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
+
 [b]RimQuickMap[/b] generates a colony map from exact world conditions — biome, hilliness, coastline, ocean neighbours, map size and world seed — instead of rerolling the planet until the right tile appears.
 
 The same world and the same request always choose the same tile, and the report records the seed and tile id needed to reproduce the map.

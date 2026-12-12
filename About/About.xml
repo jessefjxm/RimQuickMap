@@ -19,7 +19,9 @@
     <li>brrainz.harmony</li>
     <li>ludeon.rimworld</li>
   </loadAfter>
-  <description>RimQuickMap starts a new colony on a map that matches exact world conditions, instead of rerolling the planet until the right tile appears.
+  <description>RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
+
+RimQuickMap starts a new colony on a map that matches exact world conditions, instead of rerolling the planet until the right tile appears.
 
 RimQuickMap scans the generated world for a buildable tile and applies filters such as biome, hilliness, coastal or inland, ocean-neighbour count, map size and world seed. The choice is deterministic: the same world and the same request always select the same tile, and the report records the world seed and tile id so the map can be reproduced.
 

@@ -1,5 +1,7 @@
 # RimQuickMap
 
+> **Development tool.** RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
+
 RimWorld 1.7 mod for deterministic map selection.
 
 RimQuickMap generates a colony map from exact world conditions — biome, hilliness,

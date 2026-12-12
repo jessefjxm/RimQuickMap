@@ -1,5 +1,7 @@
 # RimQuickMap request reference
 
+> **Development tool.** RimQuickMap is a development tool used by AI agents to quickly generate a map with specific conditions, for reliable consistency comparison, testing and verification. It was created while working on RimExodus add-on mods. It is a pure development tool, not intended for players.
+
 This is the complete reference for the two request files, the report, the map
 dump and the screenshot/automation outputs. For an introduction see the
 [README](../README.md).
