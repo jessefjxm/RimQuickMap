@@ -142,3 +142,16 @@ LoadFolders.xml
 
 Do not upload `Source/`, `Probe/`, `docs/`, `README.md`, build outputs or
 `*.dll.locked.*`.
+
+Steam's image gallery must contain at least one real in-game screenshot
+(main menu or in-game UI, actual map). `About/Preview.png` is the main preview;
+extra gallery images live in `workshop/gallery/` and are uploaded without a web login:
+
+```powershell
+cd tools/steam-upload/bin/Release/net10.0
+./SteamUpload.exe "D:\工作综合区\rimworld-mod-lab\src\RimQuickMap\workshop\mods.json" `
+  --gallery-only --only RimQuickMap --note "Add in-game screenshots"
+```
+
+`--gallery-only` calls Steamworks `AddItemPreviewFile` and appends; do not run it
+twice for the same images. `workshop/mods.json` lists the files under `gallery`.

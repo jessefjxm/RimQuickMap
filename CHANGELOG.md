@@ -7,6 +7,8 @@
 - Main menu: start a colony directly from the dialog.
 - In game: add a settlement and map to the current save after confirmation.
 - English/Chinese UI, toolbar icon and keyed strings under `Common/`.
+- Workshop gallery: three real in-game screenshots (dev-toolbar dialog,
+  in-game confirmation, generated map).
 
 ## 1.0.0 — 2026-12-12
 

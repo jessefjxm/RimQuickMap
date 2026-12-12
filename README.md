@@ -38,6 +38,14 @@ RimQuickMap reuses the vanilla `-quicktest` new-colony flow and only replaces th
   every patch passes through to vanilla, no world or map is generated, and no
   save is written.
 
+## Screenshots
+
+Real in-game screenshots, also used in the Workshop gallery:
+
+- [Dev-toolbar dialog](workshop/gallery/01-dev-toolbar-dialog.jpg)
+- [In-game confirmation](workshop/gallery/02-ingame-confirm.jpg)
+- [Generated map](workshop/gallery/03-generated-map.jpg)
+
 ## Requirements
 
 - RimWorld 1.7 (any DLC combination; no DLC is required).
