@@ -1,0 +1,6 @@
+1.7/Assemblies/
+Source/bin/
+Source/obj/
+Probe/bin/
+Probe/obj/
+*.user

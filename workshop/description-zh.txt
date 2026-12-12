@@ -1,0 +1,48 @@
+[b]RimQuickMap[/b] 按精确的世界条件生成殖民地地图——生物群系、山地度、是否临海、海洋邻居数量、地图尺寸和世界种子——不用反复重开世界去刷一个合适的地块。
+
+同一个世界加上同一份请求，永远选中同一个地块；报告会记录复现这张地图所需的种子和地块 id。
+
+[h2]用法[/h2]
+
+[b]启动模式[/b]——让下一个新殖民地直接生成在符合条件的地图上：
+
+[list]
+[*]打开 RimWorld 的存档数据目录（包含 Saves/ 和 Config/ 的那个文件夹）。
+[*]新建 quickmap.txt，写入条件，例如：
+[code]kind=coastal
+biome=TemperateForest
+mapsize=250
+seed=my-coast[/code]
+[*]在 Steam 的 RimWorld 启动选项里加上 [b]-quicktest[/b]（属性 → 通用 → 启动选项）。
+[*]启动游戏。游戏会跳过主菜单，在第一个符合条件的地块上开始一局 Crashlanded 殖民地。
+[/list]
+
+[b]游戏内模式[/b]——给当前存档新增一张符合条件的地图：
+
+[list]
+[*]游戏运行中，在同一个目录新建 quickmap-next.txt。
+[*]模组会新增一个玩家定居点、生成地图并切换过去。
+[/list]
+
+没有请求文件时模组什么都不做：不生成世界或地图、不写存档，所有补丁都直接放行原版逻辑。
+
+[h2]报告[/h2]
+
+存档数据目录下的 quickmap-report.txt 会列出选中的地块、匹配地块总数、最多八个备选、地图种子、世界指纹和当前模组列表的哈希。Player.log 里同时会有一行 [b][RimQuickMap][/b] 状态日志。
+
+[h2]前置[/h2]
+
+RimWorld 1.7，需要 Harmony（把 Harmony 排在 RimQuickMap 前面）。不需要任何 DLC。
+
+[h2]注意[/h2]
+
+[list]
+[*]筛选发生在世界地块层面；地图内部仍由原版 genstep 生成，这不是地形画笔。
+[*]-quicktest 会用 Crashlanded 剧本、Cassandra、Rough 难度开局。
+[*]游戏内模式会往当前存档新增定居点和地图，请先备份存档。
+[*]模组没有游戏内界面，所有输入都通过请求文件。
+[/list]
+
+完整请求文件参考与源码：https://github.com/jessefjxm/RimQuickMap
+
+许可：MIT

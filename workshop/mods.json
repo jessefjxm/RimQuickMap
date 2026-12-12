@@ -1,0 +1,20 @@
+[
+  {
+    "folder": "RimQuickMap",
+    "packageId": "jessefjxm.RimQuickMap",
+    "name_en": "RimQuickMap - Deterministic Map Selection",
+    "name_zh": "RimQuickMap - 精准地图生成",
+    "preview": "D:\\工作综合区\\rimworld-mod-lab\\src\\RimQuickMap\\About\\Preview.png",
+    "description_en": "D:\\工作综合区\\rimworld-mod-lab\\src\\RimQuickMap\\workshop\\description-en.txt",
+    "description_zh": "D:\\工作综合区\\rimworld-mod-lab\\src\\RimQuickMap\\workshop\\description-zh.txt",
+    "note_en": "Initial release",
+    "note_zh": "初始发布",
+    "deps": null,
+    "load_after": null,
+    "workshopDeps": [
+      "2009463077"
+    ],
+    "repoAbout": "D:\\工作综合区\\rimworld-mod-lab\\src\\RimQuickMap\\About",
+    "publishedFileId": ""
+  }
+]

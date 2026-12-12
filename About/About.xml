@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RimQuickMap</name>
+  <author>jessefjxm</author>
+  <packageId>jessefjxm.RimQuickMap</packageId>
+  <modVersion>1.0.0</modVersion>
+  <url>https://github.com/jessefjxm/RimQuickMap</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>ludeon.rimworld</li>
+  </loadAfter>
+  <description>RimQuickMap starts a new colony on a map that matches exact world conditions, instead of rerolling the planet until the right tile appears.
+
+RimQuickMap scans the generated world for a buildable tile and applies filters such as biome, hilliness, coastal or inland, ocean-neighbour count, map size and world seed. The choice is deterministic: the same world and the same request always select the same tile, and the report records the world seed and tile id so the map can be reproduced.
+
+Two entry points:
+- Startup mode: write a request file named quickmap.txt into the RimWorld save-data folder and launch the game with the -quicktest argument. The next colony starts on the selected map; the rest of the new-colony flow stays vanilla.
+- In-game mode: write a request file named quickmap-next.txt while a game is running. RimQuickMap adds a new player settlement that matches the request and switches the camera to it.
+
+Without a request file the mod is dormant: every patch passes through to vanilla, no world or map is generated, and no save is written.
+
+Requires Harmony. RimWorld 1.7 only.
+
+Source code and the full request-file reference: https://github.com/jessefjxm/RimQuickMap
+License: MIT.</description>
+</ModMetaData>
